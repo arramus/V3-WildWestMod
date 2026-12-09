@@ -311,11 +311,12 @@
 	
 <!-- Hot Air Balloons -->
 	
-	<vehicle name="vehicleBalloon2">
+		<vehicle name="vehicleBalloon2">
 		<property name="cameraDistance" value="9, 11"/>
 		<property name="cameraTurnRate" value=".2, .35"/>
 		<property name="upAngleMax" value="3"/>
 		<property name="upForce" value="1"/>
+		<property name="airDrag_velScale_angVelScale" value=".99, .97"/>
 		<property name="steerRate" value="130"/>
 		<property name="steerCenteringRate" value="90"/>
 		<property name="tiltAngleMax" value="2"/>
@@ -330,6 +331,7 @@
 		<property name="waterY_VelMaxScale" value="2, .2"/>
 		<property name="hornSound" value="Train_horn"/>
 		<property name="recipeName" value="vehicleBalloon2Placeable" />
+		<property name="honkEvent" value="honk_trader_doors" />
 
 		<property class="engine">
 			<property name="class" value="Engine"/>
@@ -431,7 +433,7 @@
 			<property class="force0">
 				<property name="trigger" value="motor0"/>
 				<property name="type" value="relative"/>
-				<property name="force" value="0, .195, 0"/>
+				<property name="force" value="0, .1962, 0"/>
 				<property name="ceiling" value="260, 280"/>
 			</property>
 
@@ -444,7 +446,7 @@
 			<property class="force2">
 				<property name="trigger" value="inputForward"/>
 				<property name="type" value="relative"/>
-				<property name="force" value="0, 0.03,0 "/>
+				<property name="force" value="0, 0, 0.05"/>
 			</property>
 
 			<property class="force3">
@@ -453,31 +455,31 @@
 				<property name="force" value="0, .02, 0"/>
 			</property>
 
-			<property class="force4">
+			<property class="force4"> 
 				<property name="trigger" value="inputUp"/>
-				<property name="type" value="relativeTorque"/>
-				<property name="force" value="-.01, 0, 0"/>
+				<property name="type" value="relative"/>
+				<property name="force" value="0, 0.03, 0"/>
 			</property>
 
-			<property class="force5">
+			<property class="force5"> 
 				<property name="trigger" value="inputDown"/>
-				<property name="type" value="relativeTorque"/>
-				<property name="force" value=".01, 0, 0"/>
+				<property name="type" value="relative"/>
+				<property name="force" value="0, -0.03, 0"/>
 			</property>
 
-		<property class="headlight">
-			<property name="class" value="Headlight"/>
-			<property name="transform" value="Origin/headlight"/>
-			<property name="bright" value=".75"/>
-		</property>
+			<property class="headlight">
+				<property name="class" value="Headlight"/>
+				<property name="transform" value="Origin/headlight"/>
+				<property name="bright" value=".75"/>
+			</property>
 
-		<property class="storage">
-			<property name="class" value="Storage"/>
-			<property name="display_name" value="basket"/>
-			<property name="slot_type" value="basket"/>
-			<property name="mesh" value="basket"/>
-			<property name="transform" value="basket"/>
-		</property>
+			<property class="storage">
+				<property name="class" value="Storage"/>
+				<property name="display_name" value="basket"/>
+				<property name="slot_type" value="basket"/>
+				<property name="mesh" value="basket"/>
+				<property name="transform" value="basket"/>
+			</property>
 	</vehicle>
 	
 	<vehicle name="vehicleBalloon3">
@@ -485,6 +487,7 @@
 		<property name="cameraTurnRate" value=".2, .35"/>
 		<property name="upAngleMax" value="3"/>
 		<property name="upForce" value="1"/>
+		<property name="airDrag_velScale_angVelScale" value=".99, .97"/>
 		<property name="steerRate" value="130"/>
 		<property name="steerCenteringRate" value="90"/>
 		<property name="tiltAngleMax" value="2"/>
@@ -499,6 +502,7 @@
 		<property name="waterY_VelMaxScale" value="2, .2"/>
 		<property name="hornSound" value="Train_horn"/>
 		<property name="recipeName" value="vehicleBalloon3Placeable" />
+		<property name="honkEvent" value="honk_trader_doors" />
 
 		<property class="engine">
 			<property name="class" value="Engine"/>
@@ -600,7 +604,7 @@
 			<property class="force0">
 				<property name="trigger" value="motor0"/>
 				<property name="type" value="relative"/>
-				<property name="force" value="0, .195, 0"/>
+				<property name="force" value="0, .1962, 0"/>
 				<property name="ceiling" value="260, 280"/>
 			</property>
 
@@ -613,7 +617,7 @@
 			<property class="force2">
 				<property name="trigger" value="inputForward"/>
 				<property name="type" value="relative"/>
-				<property name="force" value="0, 0.03,0 "/>
+				<property name="force" value="0, 0, 0.05"/>
 			</property>
 
 			<property class="force3">
@@ -622,31 +626,31 @@
 				<property name="force" value="0, .02, 0"/>
 			</property>
 
-			<property class="force4">
+			<property class="force4"> 
 				<property name="trigger" value="inputUp"/>
-				<property name="type" value="relativeTorque"/>
-				<property name="force" value="-.01, 0, 0"/>
+				<property name="type" value="relative"/>
+				<property name="force" value="0, 0.03, 0"/>
 			</property>
 
-			<property class="force5">
+			<property class="force5"> 
 				<property name="trigger" value="inputDown"/>
-				<property name="type" value="relativeTorque"/>
-				<property name="force" value=".01, 0, 0"/>
+				<property name="type" value="relative"/>
+				<property name="force" value="0, -0.03, 0"/>
 			</property>
 
-		<property class="headlight">
-			<property name="class" value="Headlight"/>
-			<property name="transform" value="Origin/headlight"/>
-			<property name="bright" value=".75"/>
-		</property>
+			<property class="headlight">
+				<property name="class" value="Headlight"/>
+				<property name="transform" value="Origin/headlight"/>
+				<property name="bright" value=".75"/>
+			</property>
 
-		<property class="storage">
-			<property name="class" value="Storage"/>
-			<property name="display_name" value="basket"/>
-			<property name="slot_type" value="basket"/>
-			<property name="mesh" value="basket"/>
-			<property name="transform" value="basket"/>
-		</property>
+			<property class="storage">
+				<property name="class" value="Storage"/>
+				<property name="display_name" value="basket"/>
+				<property name="slot_type" value="basket"/>
+				<property name="mesh" value="basket"/>
+				<property name="transform" value="basket"/>
+			</property>
 	</vehicle>
 	
 	<vehicle name="vehicleBalloon4">
@@ -654,6 +658,7 @@
 		<property name="cameraTurnRate" value=".2, .35"/>
 		<property name="upAngleMax" value="3"/>
 		<property name="upForce" value="1"/>
+		<property name="airDrag_velScale_angVelScale" value=".99, .97"/>
 		<property name="steerRate" value="130"/>
 		<property name="steerCenteringRate" value="90"/>
 		<property name="tiltAngleMax" value="2"/>
@@ -668,6 +673,7 @@
 		<property name="waterY_VelMaxScale" value="2, .2"/>
 		<property name="hornSound" value="Train_horn"/>
 		<property name="recipeName" value="vehicleBalloon4Placeable" />
+		<property name="honkEvent" value="honk_trader_doors" />
 
 		<property class="engine">
 			<property name="class" value="Engine"/>
@@ -769,7 +775,7 @@
 			<property class="force0">
 				<property name="trigger" value="motor0"/>
 				<property name="type" value="relative"/>
-				<property name="force" value="0, .195, 0"/>
+				<property name="force" value="0, .1962, 0"/>
 				<property name="ceiling" value="260, 280"/>
 			</property>
 
@@ -782,7 +788,7 @@
 			<property class="force2">
 				<property name="trigger" value="inputForward"/>
 				<property name="type" value="relative"/>
-				<property name="force" value="0, 0.03,0 "/>
+				<property name="force" value="0, 0, 0.05"/>
 			</property>
 
 			<property class="force3">
@@ -791,31 +797,31 @@
 				<property name="force" value="0, .02, 0"/>
 			</property>
 
-			<property class="force4">
+			<property class="force4"> 
 				<property name="trigger" value="inputUp"/>
-				<property name="type" value="relativeTorque"/>
-				<property name="force" value="-.01, 0, 0"/>
+				<property name="type" value="relative"/>
+				<property name="force" value="0, 0.03, 0"/>
 			</property>
 
-			<property class="force5">
+			<property class="force5"> 
 				<property name="trigger" value="inputDown"/>
-				<property name="type" value="relativeTorque"/>
-				<property name="force" value=".01, 0, 0"/>
+				<property name="type" value="relative"/>
+				<property name="force" value="0, -0.03, 0"/>
 			</property>
 
-		<property class="headlight">
-			<property name="class" value="Headlight"/>
-			<property name="transform" value="Origin/headlight"/>
-			<property name="bright" value=".75"/>
-		</property>
+			<property class="headlight">
+				<property name="class" value="Headlight"/>
+				<property name="transform" value="Origin/headlight"/>
+				<property name="bright" value=".75"/>
+			</property>
 
-		<property class="storage">
-			<property name="class" value="Storage"/>
-			<property name="display_name" value="basket"/>
-			<property name="slot_type" value="basket"/>
-			<property name="mesh" value="basket"/>
-			<property name="transform" value="basket"/>
-		</property>
+			<property class="storage">
+				<property name="class" value="Storage"/>
+				<property name="display_name" value="basket"/>
+				<property name="slot_type" value="basket"/>
+				<property name="mesh" value="basket"/>
+				<property name="transform" value="basket"/>
+			</property>
 	</vehicle>
 	
 <!-- Donkey T0 -->
