@@ -22,6 +22,7 @@
   <property name="SleeperIsQuestExclude" value="False,False,False,False,False,False,False,False" />
   <property name="SleeperVolumeFlags" value="0,0,2,0,0,2,0,0" />
   <property name="SleeperVolumeTriggeredBy" value=" # # # # # # # " />
+  <property name="AllowDecorations" value="True" />
   <property class="IndexedBlockOffsets">
     <property class="challenge_sinks">
       <property name="0" value="22, 8, 7" />
@@ -31,9 +32,8 @@
       <property name="0" value="12, 8, 12" />
       <property name="1" value="12, 11, 12" />
       <property name="2" value="22, 8, 12" />
-      <property name="3" value="19, 11, 16" />
-      <property name="4" value="20, 11, 16" />
-      <property name="5" value="19, 8, 17" />
+      <property name="3" value="20, 11, 16" />
+      <property name="4" value="19, 8, 17" />
     </property>
     <property class="POILight">
       <property name="0" value="17, 13, 13" />
@@ -64,24 +64,23 @@
       <property name="0" value="18, 8, 12" />
     </property>
     <property class="quest_stone">
-      <property name="0" value="14, 8, 13" />
-      <property name="1" value="22, 12, 13" />
+      <property name="0" value="22, 12, 13" />
     </property>
     <property class="Rally">
-      <property name="0" value="12, 9, 20" />
+      <property name="0" value="13, 9, 21" />
     </property>
   </property>
   <property class="Stats">
-    <property name="LightsVolume" value="8467.116" />
-    <property name="TotalVertices" value="479019" />
-    <property name="TotalTriangles" value="322852" />
+    <property name="LightsVolume" value="9003.282" />
+    <property name="TotalVertices" value="478861" />
+    <property name="TotalTriangles" value="322324" />
     <property class="BlockEntities">
-      <property name="Vertices" value="424976" />
-      <property name="Triangles" value="290426" />
+      <property name="Vertices" value="425500" />
+      <property name="Triangles" value="290444" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="50989" />
-      <property name="Triangles" value="27426" />
+      <property name="Vertices" value="50307" />
+      <property name="Triangles" value="26880" />
     </property>
     <property class="ChunkMeshes1">
       <property name="Vertices" value="0" />

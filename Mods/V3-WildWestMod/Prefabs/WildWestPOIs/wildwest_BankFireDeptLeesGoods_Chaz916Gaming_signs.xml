@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<signs version="2">
+  <sign guid="72423a37-645a-49fd-b59f-8ecbdf898a1a" name="New Sign" modified="2026-12-14 00:38:44Z" next_poly_id="2" next_text_id="2" next_noise_id="2" next_group_id="0">
+    <layer name="Poly 01" type="PolygonSignLayer" pos="0, 0" rot="0" scale="1.027437, 1.027437" color="#593E3EFF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Noise 02" type="NoiseSignLayer" pos="0, 0" rot="0" scale="0.3, 0.3" color="#4B4040FF" mode="ColorOnly" seed="0" detail="4" softness="0" dilate="0" fade="0" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.27" rot="0" scale="0.3683214, 0.3683214" color="#D2C4C4FF" mode="ColorOnly" font="Stardos Stencil" text="Fire Chief" direction="0" spacing="1" softness="0" dilate="0.2" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.27" rot="0" scale="0.3683214, 0.3683214" color="#9E2020FF" mode="ColorOnly" font="Stardos Stencil" text="Fire Chief" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Text 02" type="TextSignLayer" pos="0, -0.29" rot="0" scale="0.33241, 0.33241" color="#9E2020FF" mode="ColorOnly" font="Stardos Stencil" text="Audiogasms" direction="0" spacing="1" softness="0" dilate="0.4" />
+    <layer name="Text 02" type="TextSignLayer" pos="0, -0.29" rot="0" scale="0.33241, 0.33241" color="#D2C4C4FF" mode="ColorOnly" font="Stardos Stencil" text="Audiogasms" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Noise 01" type="NoiseSignLayer" pos="0.7986903, 0.02092643" rot="0" scale="0.7552611, 0.04982511" color="#4B4040FF" mode="ColorOnly" seed="0" detail="4" softness="0" dilate="0" fade="0.36" />
+  </sign>
+  <sign guid="11defc5a-61c1-495b-8977-c3a8dbc25b27" name="New Sign" modified="2026-12-14 00:31:10Z" next_poly_id="0" next_text_id="1" next_noise_id="0" next_group_id="0">
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.21" rot="0" scale="0.4760024, 0.4760024" color="#D2C4C4FF" mode="ColorOnly" font="LiberationSans" text="FIRE" direction="0" spacing="1.16" softness="0" dilate="0.3" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.21" rot="0" scale="0.4760024, 0.4760024" color="#9E2020FF" mode="ColorOnly" font="LiberationSans" text="FIRE" direction="0" spacing="1.16" softness="0" dilate="0.14" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, -0.18" rot="0" scale="0.4760024, 0.4760024" color="#D2C4C4FF" mode="ColorOnly" font="LiberationSans" text="DEPT" direction="0" spacing="1.16" softness="0" dilate="0.3" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, -0.18" rot="0" scale="0.4760024, 0.4760024" color="#9E2020FF" mode="ColorOnly" font="LiberationSans" text="DEPT" direction="0" spacing="1.16" softness="0" dilate="0.14" />
+  </sign>
+  <sign guid="f223515a-a3cf-48cc-871c-0eaeef304a7f" name="New Sign" modified="2026-12-14 00:42:27Z" next_poly_id="1" next_text_id="1" next_noise_id="2" next_group_id="0">
+    <layer name="Poly 01" type="PolygonSignLayer" pos="0, 0" rot="0" scale="1.027437, 0.3324102" color="#423A5BFF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Noise 01" type="NoiseSignLayer" pos="0, 0" rot="0" scale="0.1540026, 0.0219293" color="#1F025DFF" mode="ColorOnly" seed="0" detail="4" softness="0" dilate="0" fade="0.22" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0" rot="0" scale="0.2572125, 0.2572125" color="#7C89A2FF" mode="ColorOnly" font="Stardos Stencil" text="Denim Workwear" direction="0" spacing="1" softness="0" dilate="0.3" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0" rot="0" scale="0.2572125, 0.2572125" color="#0D295EFF" mode="ColorOnly" font="Stardos Stencil" text="Denim Workwear" direction="0" spacing="1" softness="0" dilate="0" />
+    <layer name="Noise 02" type="NoiseSignLayer" pos="0, 0" rot="0" scale="0.1463025, 0.1463025" color="#1F025DFF" mode="ColorOnly" seed="0" detail="4" softness="0" dilate="0" fade="0.5" />
+  </sign>
+  <sign guid="81706b4e-3202-42f1-82d9-32f31f48e7d6" name="New Sign" modified="2026-12-14 00:43:46Z" next_poly_id="0" next_text_id="1" next_noise_id="0" next_group_id="0">
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.02" rot="0" scale="0.5274264, 0.5274264" color="#775A5AFF" mode="ColorOnly" font="Dancing Script" text="BANK" direction="0" spacing="1.31" softness="0" dilate="0.6" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.02" rot="0" scale="0.5274264, 0.5274264" color="#1B0A0AFF" mode="ColorOnly" font="Dancing Script" text="BANK" direction="0" spacing="1.31" softness="0" dilate="0.36" />
+  </sign>
+</signs>
