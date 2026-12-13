@@ -10,7 +10,7 @@
   <property name="Tags" value="oldwest" />
   <property name="QuestTags" value="clear, fetch, infested" />
   <property name="TraderArea" value="False" />
-  <property name="PrefabSize" value="25, 17, 25" />
+  <property name="PrefabSize" value="25, 18, 25" />
   <property name="RotationToFaceNorth" value="0" />
   <property name="Zoning" value="none" />
   <property name="YOffset" value="-8" />
@@ -52,8 +52,11 @@
     <property class="challenge_pallet">
       <property name="0" value="17, 8, 4" />
     </property>
+    <property class="quest_feather">
+      <property name="0" value="22, 16, 6" />
+    </property>
     <property class="challenge_cars">
-      <property name="0" value="2, 8, 22" />
+      <property name="0" value="20, 8, 22" />
     </property>
     <property class="challenge_polymers">
       <property name="0" value="15, 8, 1" />
@@ -71,16 +74,16 @@
     </property>
   </property>
   <property class="Stats">
-    <property name="LightsVolume" value="9003.282" />
-    <property name="TotalVertices" value="478861" />
-    <property name="TotalTriangles" value="322324" />
+    <property name="LightsVolume" value="9275.553" />
+    <property name="TotalVertices" value="563313" />
+    <property name="TotalTriangles" value="358678" />
     <property class="BlockEntities">
-      <property name="Vertices" value="425500" />
-      <property name="Triangles" value="290444" />
+      <property name="Vertices" value="509980" />
+      <property name="Triangles" value="326812" />
     </property>
     <property class="ChunkMeshes0">
-      <property name="Vertices" value="50307" />
-      <property name="Triangles" value="26880" />
+      <property name="Vertices" value="50279" />
+      <property name="Triangles" value="26866" />
     </property>
     <property class="ChunkMeshes1">
       <property name="Vertices" value="0" />
