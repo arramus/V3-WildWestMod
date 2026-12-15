@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<signs version="2">
+  <sign guid="599b93d7-fa20-4886-82db-d3cb7db7651c" name="New Sign" modified="2026-12-15 22:24:17Z" next_poly_id="1" next_text_id="2" next_noise_id="0" next_group_id="0">
+    <layer name="Poly 01" type="PolygonSignLayer" pos="0, 0" rot="0" scale="1.027437, 0.4081125" color="#363E55FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.21" rot="0" scale="0.3877067, 0.3877067" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Quack's" direction="0" spacing="1" softness="0" dilate="0.12" />
+    <layer name="Text 02" type="TextSignLayer" pos="0, -0.12" rot="0" scale="0.3877067, 0.3877067" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Apothecary" direction="0" spacing="1" softness="0" dilate="0.12" />
+  </sign>
+  <sign guid="be9d9488-7ebc-48d7-9e4d-5ebb8256e74d" name="New Sign" modified="2026-12-15 22:25:58Z" next_poly_id="0" next_text_id="0" next_noise_id="0" next_group_id="0">
+    <layer name="Poly 01" type="PolygonSignLayer" pos="0, 0" rot="0" scale="1.027437, 0.4081125" color="#363E55FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Text 01" type="TextSignLayer" pos="-0.01, 0.19" rot="0" scale="0.3, 0.3" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Quack's Miracle" direction="0" spacing="1" softness="0" dilate="0.12" />
+    <layer name="Text 02" type="TextSignLayer" pos="0, -0.12" rot="0" scale="0.4081123, 0.4081123" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Elixirs" direction="0" spacing="1" softness="0" dilate="0.12" />
+  </sign>
+  <sign guid="4b8e4326-f647-4568-b4aa-d19f0403e7b6" name="New Sign" modified="2026-12-15 22:31:47Z" next_poly_id="0" next_text_id="0" next_noise_id="0" next_group_id="0">
+    <layer name="Poly 01" type="PolygonSignLayer" pos="0, 0" rot="0" scale="1.716008, 0.6816227" color="#363E55FF" mode="ColorOnly" sides="4" smoothness="0" starify="0" softness="0" dilate="0" frequency="5" shapeMode="Normal" />
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.29" rot="0" scale="0.4760022, 0.4760022" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Quack's" direction="0" spacing="1" softness="0" dilate="0.12" />
+    <layer name="Text 02" type="TextSignLayer" pos="0, -0.18" rot="0" scale="0.4760022, 0.4760022" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Apothecary" direction="0" spacing="1" softness="0" dilate="0.12" />
+  </sign>
+  <sign guid="47bff71b-fd43-40c0-9a2d-be78fb083ba8" name="New Sign" modified="2026-12-15 22:33:09Z" next_poly_id="0" next_text_id="0" next_noise_id="0" next_group_id="0">
+    <layer name="Text 01" type="TextSignLayer" pos="0, 0.02" rot="0" scale="0.2205275, 0.2205275" color="#ABA0A0FF" mode="ColorOnly" font="Dancing Script" text="Travelling Medicine Man" direction="0" spacing="1" softness="0" dilate="0.12" />
+  </sign>
+</signs>
