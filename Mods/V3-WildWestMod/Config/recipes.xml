@@ -1659,7 +1659,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 <recipe name="combineStation" count="1">
 	<ingredient name="resourceScrapIron" count="50"/>
 	<ingredient name="resourceWood" count="100"/>
-</recipe>		 
+</recipe>
 
 <!--recipe name="industrialLight01_player" count="1" craft_area="workbench" tags="perkAdvancedEngineering,learnable">
 	<ingredient name="resourceForgedIron" count="4"/>
@@ -5042,7 +5042,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="resourceScrapIron" count="25"/>
 </recipe>
 	
-	<recipe name="foodcottagebake" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodcottagebake" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	    <ingredient name="foodCanBeef" count="1"/>
 		<ingredient name="foodGrilledMeat" count="1"/>
 	    <ingredient name="foodCropPotato" count="2"/>
@@ -5086,7 +5086,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="resourceGlue" count="1"/>
 	</recipe>
 
-	<recipe name="foodHoneyBread" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot">
+	<recipe name="foodHoneyBread" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodHoneyComb" count="3"/>
 	<ingredient name="foodCornMeal" count="2"/>
 	<ingredient name="drinkJarBoiledWater" count="1"/>
@@ -5094,7 +5094,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 
-	<recipe name="foodHoneyPumpkinPie" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot">
+	<recipe name="foodHoneyPumpkinPie" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodHoneyComb" count="3"/>
 	<ingredient name="foodCropPumpkin" count="2"/>
 	<ingredient name="foodEgg" count="1"/>
@@ -5102,7 +5102,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 
-	<recipe name="drinkHoneyBeer" count="1" craft_area="campfire" craft_tool="toolCookingPot">
+	<recipe name="drinkHoneyBeer" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="drinkJarBeer" count="1"/>
 	<ingredient name="foodHoneyComb" count="5"/>
 	</recipe>
@@ -5117,7 +5117,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="resourceWood" count="50"/>
 	</recipe>	
 	
-	<recipe name="foodEggQuiche" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodEggQuiche" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	<ingredient name="foodEgg" count="3"/>
 	<ingredient name="foodCornMeal" count="5"/>
 	<ingredient name="foodGrilledMeat" count="1"/>
@@ -5125,14 +5125,14 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="foodCropMushrooms" count="1"/>		
 	</recipe>
 	
-	<recipe name="foodEggSandwich" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodEggSandwich" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="foodEggBoiled" count="2"/>
 	<ingredient name="foodWildWestAcornFlour" count="1"/>
 	<ingredient name="drinkJarBoiledWater" count="1"/>
 	<ingredient name="resourceAnimalFat" count="1"/>	
 	</recipe>
 	
-	<recipe name="foodChickenStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+	<recipe name="foodChickenStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	<ingredient name="foodCanChicken" count="1"/>
 	<ingredient name="foodCropPotato" count="2"/>
 	<ingredient name="foodCropCorn" count="2"/>
@@ -5140,13 +5140,13 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="drinkJarBoiledWater" count="1"/>
 	</recipe>
 	
-	<recipe name="foodRoastChicken" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodRoastChicken" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="GrownChicken" count="1"/>
 	<ingredient name="foodCropPotato" count="2"/>
 	<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 	
-	<recipe name="foodChickSticks" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+	<recipe name="foodChickSticks" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef,grill">
 	<ingredient name="CaughtChick" count="3"/>
 	<ingredient name="foodHoneyComb" count="1"/>
 	<ingredient name="foodWildWestAcornFlour" count="1"/>
@@ -5154,13 +5154,13 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="resourceWood" count="1"/>
 	</recipe>
 	
-	<recipe name="foodCanChicken" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodCanChicken" count="1" craft_time="60" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	<ingredient name="GrownChicken" count="1"/>
 	<ingredient name="drinkJarBoiledWater" count="1"/>
 	<ingredient name="resourceScrapIron" count="5"/>
 	</recipe>
 	
-	<recipe name="foodCanStock" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodCanStock" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="resourceBone" count="6"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCropPumpkin" count="1"/>
@@ -5550,12 +5550,12 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="treePlantedOak1m" count="4"/>
 	</recipe>
 
-    <recipe name="foodWildWestAcornHardtack" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+    <recipe name="foodWildWestAcornHardtack" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	    <ingredient name="foodWildWestAcornFlour" count="1"/>
 	    <ingredient name="drinkJarBoiledWater" count="1"/>
     </recipe>
 
-    <recipe name="foodWildWestBaconAndEggsAndAcornHardtack" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+    <recipe name="foodWildWestBaconAndEggsAndAcornHardtack" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	    <ingredient name="foodWildWestAcornHardtack" count="1"/>
 		<ingredient name="foodRawMeat" count="5"/>
 		<ingredient name="foodEgg" count="2"/>
@@ -5564,13 +5564,13 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		</effect_group>
     </recipe>
 	
-    <recipe name="foodWildWestPineConeJam" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+    <recipe name="foodWildWestPineConeJam" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 	    <ingredient name="treePlantedMountainPine1m" count="4"/>
 	    <ingredient name="foodHoney" count="1"/>
 	    <ingredient name="drinkJarBoiledWater" count="1"/>		
     </recipe>
 	
-    <recipe name="foodWildWestPineConeJamPancakes" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef">
+    <recipe name="foodWildWestPineConeJamPancakes" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="learnable,perkMasterChef,cookingPotFood">
 	    <ingredient name="foodWildWestPineConeJam" count="1"/>
 	    <ingredient name="foodWildWestAcornFlour" count="1"/>
 	    <ingredient name="foodEgg" count="2"/>		
@@ -5581,7 +5581,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="foodCornMeal" count="1"/>
 	</recipe>
 	
-	<recipe name="foodFriedCatfish" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodFriedCatfish" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="resourceCatfish" count="1"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
@@ -5589,7 +5589,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="foodEgg" count="1"/>
 	</recipe>
 	
-	<recipe name="foodShamBreadPudding" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodShamBreadPudding" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodShamSandwich" count="1"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
 	    <ingredient name="foodHoney" count="1"/>
@@ -5601,7 +5601,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="treePlantedMountainPine1m" count="4"/>
 	</recipe>
 	
-	<recipe name="foodBlueberryPemmican" count="2" craft_time="18" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+	<recipe name="foodBlueberryPemmican" count="2" craft_time="18" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef,grill">
 		<ingredient name="foodCropBlueberries" count="5"/>
 		<ingredient name="resourceAnimalFat" count="2"/>
 		<ingredient name="foodPineNuts" count="1"/>		
@@ -5611,7 +5611,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodRubaboo" count="1" craft_time="48" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodRubaboo" count="1" craft_time="48" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodBlueberryPemmican" count="2"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCropCorn" count="2"/>
@@ -5619,7 +5619,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="foodCanStock" count="1"/>
 	</recipe>
 	
-	<recipe name="foodTallmanBradJerky" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef">
+	<recipe name="foodTallmanBradJerky" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingGrill" tags="perkMasterChef,grill">
 		<ingredient name="foodHoneyComb" count="1"/>		
 		<ingredient name="foodRawMeat" count="5"/>
 		<effect_group>
@@ -5627,7 +5627,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodSuperCornMeatStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodSuperCornMeatStew" count="1" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodGrilledMeat" count="1"/>
 		<ingredient name="foodCropPotato" count="2"/>
 		<ingredient name="foodCropGraceCorn" count="2"/>
@@ -5638,13 +5638,13 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		</effect_group>
 	</recipe>
 	
-	<recipe name="foodSuperHoneyPopcorn" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodSuperHoneyPopcorn" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodCropGraceCorn" count="2"/>
 		<ingredient name="foodHoneyComb" count="1"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 	
-	<recipe name="foodSuperCornSuperSupper" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+	<recipe name="foodSuperCornSuperSupper" count="1" craft_time="12" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 		<ingredient name="foodSuperCornMeatStew" count="1"/>
 		<ingredient name="foodSuperHoneyPopcorn" count="1"/>
 		<ingredient name="foodChickSticks" count="1"/>
@@ -5753,7 +5753,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="resourceScrapPolymers" count="25"/>
 	</recipe>
 	
-<recipe name="foodCampfireBeans" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+<recipe name="foodCampfireBeans" count="1" craft_time="36" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodRawMeat" count="5"/>
 	<ingredient name="foodPintoBeans" count="16"/>
 	<ingredient name="foodCanChili" count="1"/>
@@ -5764,7 +5764,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	</effect_group>
 </recipe>
 
-<recipe name="foodChowder" count="1" craft_time="48" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+<recipe name="foodChowder" count="1" craft_time="48" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodCanSalmon" count="1"/>
 	<ingredient name="foodCropPotato" count="2"/>
 	<ingredient name="foodBoarMilk" count="2"/>
@@ -5772,7 +5772,7 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 	<ingredient name="foodPintoBeans" count="10"/>
 </recipe>
 
-<recipe name="foodCrawfishGumbo" count="1" craft_time="48" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable">
+<recipe name="foodCrawfishGumbo" count="1" craft_time="48" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,learnable,cookingPotFood">
 	<ingredient name="foodWildWestAcornFlour" count="1"/>
 	<ingredient name="foodCanStock" count="1"/>
 	<ingredient name="foodOkra" count="16"/>
@@ -5791,14 +5791,14 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 
 	<!-- Apple Dishes -->
 	
-	<recipe name="foodApplePie" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodApplePie" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodApple" count="2"/>
 		<ingredient name="foodWildWestAcornFlour" count="1"/>
 		<ingredient name="foodEgg" count="1"/>
 		<ingredient name="resourceAnimalFat" count="1"/>
 	</recipe>
 	
-	<recipe name="foodHoneyApple" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef">
+	<recipe name="foodHoneyApple" count="1" craft_time="18" craft_area="campfire" craft_tool="toolCookingPot" tags="perkMasterChef,cookingPotFood">
 		<ingredient name="foodApple" count="1"/>
 		<ingredient name="foodHoneyComb" count="1"/>
 		<ingredient name="resourceWood" count="1"/>
