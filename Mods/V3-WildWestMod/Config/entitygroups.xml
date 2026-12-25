@@ -785,14 +785,14 @@
  <!-- First Crispy Family-->
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS40']">
 		<e n="guppyVultureBurnt" />
-		<e n="zombieBurnt" p="0.05" />
+		<e n="zombieBurnt" p="0.3" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS80']">
 		<e n="guppyVultureBurnt" />
-		<e n="guppyMommaVultureBurnt" p="0.1" />
-		<e n="zombieBurnt" p="0.05" />
-		<e n="zombieTheRat" p="0.025" />
+		<e n="guppyMommaVultureBurnt" p="0.3" />
+		<e n="zombieBurnt" p="0.3" />
+		<e n="zombieTheRat" p="0.3" />
 	</set>
 
  <!-- First Grin Bomber - Military-->
@@ -815,11 +815,11 @@
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS121']">
 		<e n="guppyVultureBurnt" />
-		<e n="guppyMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.05" />
-		<e n="zombieTheRat" p="0.025" />
-		<e n="zombieTheRatFeral" p="0.025" />
+		<e n="guppyMommaVultureBurnt" p="0.3" />
+		<e n="zombieBurnt" p="0.3" />
+		<e n="zombieBurntFeral" p="0.3" />
+		<e n="zombieTheRat" p="0.3" />
+		<e n="zombieTheRatFeral" p="0.3" />
 	</set>
 
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS140']">
@@ -844,60 +844,60 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS153']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.2" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.1" />
-		<e n="zombieBurnt" p="0.075" />
-		<e n="zombieBurntFeral" p="0.05" />
-		<e n="zombieBurntRadiated" p="0.025" />
-		<e n="zombieTheRat" p="0.075" />
-		<e n="zombieTheRatFeral" p="0.05" />
-		<e n="zombieTheRatRadiated" p="0.025" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.3" />
+		<e n="zombieBurnt" p="0.3" />
+		<e n="zombieBurntFeral" p="0.3" />
+		<e n="zombieBurntRadiated" p="0.3" />
+		<e n="zombieTheRat" p="0.3" />
+		<e n="zombieTheRatFeral" p="0.3" />
+		<e n="zombieTheRatRadiated" p="0.3" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS195']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.2" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.1" />
-		<e n="zombieBurnt" p="0.075" />
-		<e n="zombieBurntFeral" p="0.05" />
-		<e n="zombieBurntRadiated" p="0.025" />
-		<e n="zombieTheRat" p="0.075" />
-		<e n="zombieTheRatFeral" p="0.05" />
-		<e n="zombieTheRatRadiated" p="0.025" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.3" />
+		<e n="zombieBurnt" p="0.3" />
+		<e n="zombieBurntFeral" p="0.3" />
+		<e n="zombieBurntRadiated" p="0.3" />
+		<e n="zombieTheRat" p="0.3" />
+		<e n="zombieTheRatFeral" p="0.3" />
+		<e n="zombieTheRatRadiated" p="0.3" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS255']">
-		<e n="zombieMaleHazmat" />
-		<e n="zombieSoldier" p="0.5" />
-		<e n="zombieMutated" p="0.5" />
-		<e n="zombieSoldierFeral" p="0.3" />		
-		<e n="zombieMaleHazmatFeral" p="0.3" />
-		<e n="zombieMutatedFeral" p="0.3" />
-		<e n="zombieSoldierRadiated" p="0.15" />
-		<e n="zombieMaleHazmatRadiated" p="0.15" />
-		<e n="zombieMutatedRadiated" p="0.15" />
-		<e n="zombieBusinessManRadiatedGunslinger" p="0.05" />
-		<e n="zombieBusinessManChargedGunslinger" p="0.025" />
-		<e n="zombieBusinessManInfernalGunslinger" p="0.015" />
-		<e n="zombieMolotovSoldierFeral" p="0.05" />
-		<e n="zombieSpiderFeralFireGlider" p="0.05" />
-		<e n="zombieSkateboarderUndertakerRadiated" p="0.05" />
-		<e n="zombieGrinBomb" p="0.05" />
+		<e n="zombieSoldier" p="0.25" />
+		<e n="zombieMaleHazmat" p="0.25" />
+		<e n="zombieMutated" p="0.25" />
+		<e n="zombieSoldierFeral" p="0.25" />
+		<e n="zombieMaleHazmatFeral" p="0.25" />
+		<e n="zombieMutatedFeral" p="0.25" />
+		<e n="zombieSoldierRadiated" p="0.5" />
+		<e n="zombieMaleHazmatRadiated" p="0.5" />
+		<e n="zombieMutatedRadiated" p="0.5" />
+		<e n="zombieMolotovSoldierFeral" p="0.15" />
+		<e n="zombieSpiderFeralFireGlider" p="0.15" />
+		<e n="zombieBusinessManRadiatedGunslinger" p="0.15" />
+		<e n="zombieBusinessManChargedGunslinger" p="0.05" />
+		<e n="zombieBusinessManInfernalGunslinger" p="0.025" />
+		<e n="zombieSkateboarderUndertakerRadiated" p="0.15" />
+		<e n="zombieGrinBomb" p="0.1" />
 	</set>				   
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS304']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS354']">
@@ -921,16 +921,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS407']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS453']">
 		<e n="zombieSoldier" p="0.1" />
@@ -954,16 +954,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS501']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS550']">
 		<e n="zombieSoldier" p="0.1" />
@@ -987,16 +987,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS600']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS651']">
@@ -1021,16 +1021,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS704']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS758']">
@@ -1055,16 +1055,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS802']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS858']">
@@ -1089,16 +1089,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS904']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS951']">
@@ -1123,16 +1123,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1010']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1106']">
@@ -1157,16 +1157,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1206']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1308']">
@@ -1191,16 +1191,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1412']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1506']">
@@ -1225,16 +1225,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1601']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1712']">
@@ -1259,16 +1259,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1811']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1911']">
@@ -1293,16 +1293,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS1999']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2102']">
@@ -1327,16 +1327,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2207']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2314']">
@@ -1361,16 +1361,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2407']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2501']">
@@ -1395,16 +1395,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2612']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2708']">
@@ -1429,16 +1429,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2805']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS2903']">
@@ -1463,16 +1463,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3003']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3103']">
@@ -1497,16 +1497,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3204']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3306']">
@@ -1531,16 +1531,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3410']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3514']">
@@ -1565,16 +1565,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3601']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3707']">
@@ -1599,16 +1599,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3814']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 	</set>
 	
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS3904']">
@@ -1633,16 +1633,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS4013']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 		<e n="zombieSoldier" p="0.1" />
 		<e n="zombieMaleHazmat" p="0.1" />
 		<e n="zombieMutated" p="0.1" />
@@ -1664,16 +1664,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS4031']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 		<e n="zombieSoldier" p="0.1" />
 		<e n="zombieMaleHazmat" p="0.1" />
 		<e n="zombieMutated" p="0.1" />
@@ -1695,16 +1695,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS4049']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 		<e n="zombieSoldier" p="0.1" />
 		<e n="zombieMaleHazmat" p="0.1" />
 		<e n="zombieMutated" p="0.1" />
@@ -1726,16 +1726,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS4067']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 		<e n="zombieSoldier" p="0.1" />
 		<e n="zombieMaleHazmat" p="0.1" />
 		<e n="zombieMutated" p="0.1" />
@@ -1757,16 +1757,16 @@
 	<set xpath="/entitygroups/entitygroup[@name='feralHordeStageGS4086']">
 		<e n="guppyVultureBurnt" />
 		<e n="guppyMommaVultureBurnt" p="0.4" />
-		<e n="guppyRadiatedMommaVultureBurnt" p="0.3" />
-		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.2" />
-		<e n="zombieBurnt" p="0.1" />
-		<e n="zombieBurntFeral" p="0.075" />
-		<e n="zombieBurntRadiated" p="0.05" />
-		<e n="zombieBurntCharged" p="0.025" />		
-		<e n="zombieBurntInfernal" p="0.025" />		
-		<e n="zombieTheRat" p="0.1" />
-		<e n="zombieTheRatFeral" p="0.075" />
-		<e n="zombieTheRatRadiated" p="0.05" />
+		<e n="guppyRadiatedMommaVultureBurnt" p="0.4" />
+		<e n="guppyRadiatedFireMommaVultureBurnt" p="0.4" />
+		<e n="zombieBurnt" p="0.4" />
+		<e n="zombieBurntFeral" p="0.4" />
+		<e n="zombieBurntRadiated" p="0.4" />
+		<e n="zombieBurntCharged" p="0.4" />		
+		<e n="zombieBurntInfernal" p="0.4" />		
+		<e n="zombieTheRat" p="0.4" />
+		<e n="zombieTheRatFeral" p="0.4" />
+		<e n="zombieTheRatRadiated" p="0.4" />
 		<e n="zombieSoldier" p="0.1" />
 		<e n="zombieMaleHazmat" p="0.1" />
 		<e n="zombieMutated" p="0.1" />
