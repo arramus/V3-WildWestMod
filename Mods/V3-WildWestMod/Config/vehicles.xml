@@ -230,6 +230,12 @@
             <property name="modT" value="M/Campfire"/>
         </property>
 		
+		<property class="cementmixer">
+            <property name="class" value="VehiclePart"/>
+            <property name="mod" value="cementMixer"/>
+            <property name="modT" value="M/CementMixer"/>
+        </property>
+		
 		<property class="storage">
 			<property name="class" value="Storage"/>
 			<property name="mod" value="storage"/>

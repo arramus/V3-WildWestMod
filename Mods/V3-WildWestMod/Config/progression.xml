@@ -863,7 +863,7 @@
 			<!-- <unlock_entry item="toolVise" unlock_tier="1"/> --><!-- Planning for level 28 and workstationsT3-1 -->
 			<!--unlock_entry item="cntApiary" unlock_tier="1"/-->
 			<unlock_entry item="toolDewTarp" unlock_tier="1"/>
-			<unlock_entry item="cementMixer" unlock_tier="2"/>
+			<unlock_entry item="cementMixer,modVehicleCementMixer" unlock_tier="2"/>
 			<unlock_entry item="Ammobench" unlock_tier="3"/>			
 			<!-- <unlock_entry item="toolReloadPress" unlock_tier="5"/> --><!-- Planning for level 36 and workstationsT3-5 -->
 			<!-- <unlock_entry item="toolEngineUpgrade" unlock_tier="6"/> --><!-- Planning for level 38 and workstationsT3-6 -->
@@ -894,7 +894,7 @@
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="26,100" value="1" tags="toolDewGatherer"/>
 			<!--passive_effect name="RecipeTagUnlocked" operation="base_set" level="30,100" value="1" tags="cntApiary"/-->
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="30,100" value="1" tags="toolDewTarp"/>
-			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="32,100" value="1" tags="cementMixer"/>
+			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="32,100" value="1" tags="cementMixer,modVehicleCementMixer"/>
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="36,100" value="1" tags="Ammobench"/>			
 			<!--passive_effect name="RecipeTagUnlocked" operation="base_set" level="40,100" value="1" tags="toolApiaryExtractor"/-->
 			<!--passive_effect name="RecipeTagUnlocked" operation="base_set" level="44,100" value="1" tags="toolApiaryBroodBox"/-->

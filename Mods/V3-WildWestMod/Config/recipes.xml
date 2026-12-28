@@ -6631,7 +6631,15 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="resourceDuctTape" count="10"/>
 		<ingredient name="resourceSpring" count="10"/>
 		<ingredient name="resourceMechanicalParts" count="10"/>
-	</recipe>	
+	</recipe>
+
+	<recipe name="modVehicleCementMixer" count="1" craft_area="workbench" tags="learnable,workbenchCrafting">
+		<ingredient name="resourceForgedIron" count="30"/>
+		<ingredient name="resourceSpring" count="4"/>
+		<ingredient name="resourceMetalPipe" count="10"/>
+		<ingredient name="resourceMechanicalParts" count="10"/>
+		<ingredient name="resourceAnimalFat" count="5"/>
+	</recipe>
 	
 	<recipe name="modVehicleChemistryStation" count="1" craft_area="workbench" tags="learnable,workbenchCrafting">
 		<ingredient name="toolBeaker" count="1"/>

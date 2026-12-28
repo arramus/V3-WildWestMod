@@ -7177,7 +7177,7 @@
 
 <item name="vehicleSteamWagonPlaceable">
 	<property name="Extends" value="vehicleMinibikePlaceable"/>
-	<property name="Tags" value="T3,vehicle,vengine,vfuel,vlight,vplow,vseat,vstorage,vturret,vworkbench,vforge,vchemistry,vcampfire,canHaveCosmetic"/>
+	<property name="Tags" value="T3,vehicle,vengine,vfuel,vlight,vplow,vseat,vstorage,vturret,vworkbench,vforge,vchemistry,vcampfire,vcement,canHaveCosmetic"/>
 	<property name="Meshfile" value="#@modfolder:Resources/SteamWarOak.unity3d?SteamWarOak"/>
 	<property name="EconomicValue" value="30000"/>
 	<!--property name="TraderStageTemplate" value="vehicleTier4"/--><!-- vehicleTruck4x4Placeable -->

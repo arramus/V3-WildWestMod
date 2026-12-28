@@ -81,7 +81,7 @@
   
 <!-- Steam Wagon -->
   
- <SoundDataNode name="Train_horn1"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+<SoundDataNode name="Train_horn1"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
 	<Noise ID="4" noise="60" time="3" heat_map_strength="0.2" heat_map_time="90"/>
 	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?TrainSteamWhistle1"/>
 	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?TrainSteamWhistle1"/>

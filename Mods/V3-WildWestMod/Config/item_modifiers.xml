@@ -243,6 +243,12 @@
 		<property name="CustomIcon" value="modVehicleWorkbench"/>
     </item_modifier>
 	
+	<item_modifier name="modVehicleCementMixer" installable_tags="vcement" modifier_tags="cementMixer" blocked_tags="noMods" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="UnlockedBy" value="craftingWorkstations"/>
+		<property name="CustomIcon" value="modVehicleCementMixer"/>
+    </item_modifier>
+	
 	<item_modifier name="modVehicleTurret" installable_tags="vturret" modifier_tags="turret" blocked_tags="noMods" type="attachment">
 		<property name="Extends" value="modGeneralMaster"/>
 		<property name="UnlockedBy" value="craftingWorkstations"/>
