@@ -10,6 +10,233 @@
 	
 	<append xpath="/vehicles">
 	
+<vehicle name="vehicleSteamWagon">       
+		<property name="cameraDistance" value="5.5, 10"/>
+		<property name="cameraTurnRate" value=".2, .35"/>
+		<property name="upAngleMax" value="70"/>
+		<property name="upForce" value="1"/>
+		<property name="steerAngleMax" value="32"/>
+		<property name="steerRate" value="130"/>
+		<property name="steerCenteringRate" value="90"/>
+		<property name="tiltAngleMax" value="80"/>
+		<property name="tiltThreshold" value="3"/>
+		<property name="tiltDampening" value=".22"/>
+		<property name="tiltDampenThreshold" value="8"/>
+		<property name="tiltUpForce" value="0"/>
+		<property name="motorTorque_turbo" value="3500, 1500, 4500, 2000"/>
+        <property name="velocityMax_turbo" value="9, 6, 12, 8"/>
+		<property name="brakeTorque" value="6000"/>
+		<property name="unstickForce" value="1"/>
+		<property name="waterDrag_y_velScale_velMaxScale" value="1.8, .9, .1"/>
+		<property name="wheelPtlScale" value="1"/>
+		<property name="hornSound" value="Train_horn1"/>
+		<property name="recipeName" value="vehicleSteamWagonPlaceable"/>
+		<property name="honkEvent" value="honk_trader_doors" />
+
+		<property class="chassis">
+			<property name="class" value="Chassis"/>
+			<property name="paint" value="M"/>
+		</property>
+
+		<property class="engine">
+			<property name="class" value="Engine"/>
+			<property name="particleOn" value="Particles/p_on"/>
+			<property name="particleDamaged" value="Particles/p_damaged"/>
+			<property name="particleBroken" value="Particles/p_broken"/>
+			<property name="fuelKmPerL" value=".1"/>
+			<property name="foodDrain" value=".002,.00811"/><!-- driving/turbo, truck -->
+			<property name="gear1" value="
+								500,2500, -1400,800,0, 700,2200,900,
+								Vehicles/Suv/Train_accel11,
+								Vehicles/Suv/Train_accel11,
+								0, .7, 1, .1, -9, .12, .1, Train_idle_lp1,
+								-.4, -.02, .7, .7, -.2, 9, .2, Train_max_speed_lp1
+								"/>
+			<property name="gear2" value="
+								500,2500, -2000,1000,2000, 600,2200,800,
+								Vehicles/Suv/Train_accel11,
+								Vehicles/Suv/Train_accel11,
+								-.25, -.05, .2, .4, -1, 1, .1, Train_max_speed_lp1
+								"/>
+			<property name="gear3" value="
+								500,2500, -2000,1000,2000, 500,2200,1000,
+								Vehicles/Suv/Train_accel11,
+								Vehicles/Suv/Train_accel11,
+								-.28, -.07, .3, .6, -1, 1, .1, Train_max_speed_lp1
+								"/>
+			<property name="gear4" value="
+								500,2500, -2000,1000,2000, 500,9999,9999,
+								,
+								Vehicles/Suv/Train_accel11,
+								-.31, -.08, .6, .9, -1, 1, .1, Train_max_speed_lp
+								"/>
+			<property name="sound_start" value=""/>
+			<property name="sound_shut_off" value="SteamPressure_shutoff1"/>
+			<property name="sound_no_fuel_shut_off" value="Vehicles/Motorbike/motorbike_empty"/>
+			<property name="mod" value="speed"/>
+			<property name="modT" value="M/Turbo"/>
+		</property>
+
+		<property class="fuelTank">
+			<property name="class" value="FuelTank"/>
+			<property name="capacity" value="400"/>
+			<property name="mod" value="fueltank"/>
+			<property name="modT" value="M/Fuel"/>
+		</property>
+
+		<property class="handlebars">
+			<property name="class" value="Steering"/>
+			<property name="transform" value="M/SteeringWheel"/>
+			<property name="steerAngle" value="0, 30, 0"/>
+			<property name="IKHandLPosition" value="-.192, .266, -.041"/>
+			<property name="IKHandLRotation" value="229.7, 170.7, 257.6"/>
+			<property name="IKHandRPosition" value=".251, .231, -.071"/>
+			<property name="IKHandRRotation" value="57.1, 180.0, 288.6"/>
+		</property>
+		
+		<property class="seat0">
+			<property name="class" value="Seat"/>
+			<property name="pose" value="20"/>
+			<property name="position" value="  -0.045, 1.1, 1.1"/>
+			<property name="IKFootLPosition" value="-0.154, .388, .138"/>
+			<property name="IKFootLRotation" value="0, 0, 0"/>
+			<property name="IKFootRPosition" value=".154, .388, .138"/>
+			<property name="IKFootRRotation" value="0, 0, 0"/>
+			<property name="rotation" value="-20, 0, 0"/>
+			<property name="exit" value="-1.9,0,0 ~ .9,0,0 ~ 0,0,-1.5 ~ 0,0,1.6 ~ 0,1.5,0"/>
+		</property>
+
+        <property class="seat1">
+			<property name="class" value="Seat"/>
+			<property name="pose" value="21"/>
+			<property name="position" value=" 0.65, 0.9, -0.1"/>                              
+			<property name="IKFootLPosition" value="-0.154, .388, .138"/>
+			<property name="IKFootLRotation" value="0, 0, 0"/>
+			<property name="IKFootRPosition" value=".154, .388, .138"/>
+			<property name="IKFootRRotation" value="0, 0, 0"/>
+			<property name="rotation" value="-20, 0, 0"/>
+			<property name="exit" value="-1.9,0,0 ~ .9,0,0 ~ 0,0,-1.5 ~ 0,0,1.6 ~ 0,1.5,0"/>
+		</property>
+
+		<property class="seat2">
+			<property name="class" value="Seat"/>
+			<property name="pose" value="21"/>
+			<property name="position" value=" -0.77, 0.98, -0.1"/>                              
+			<property name="IKFootLPosition" value="-0.154, .448, -.258"/>
+			<property name="IKFootLRotation" value="0, 0, 0"/>
+			<property name="IKFootRPosition" value="0.154, .448, -.258"/>
+			<property name="IKFootRRotation" value="0, 0, 0"/>
+			<property name="rotation" value="-20, 0, 0"/>
+			<property name="exit" value="-1.9,0,0 ~ .9,0,0 ~ 0,0,-1.5 ~ 0,0,1.6 ~ 0,1.5,0"/>
+		</property>
+
+        <property class="wheel0">
+		   <property name="steerTransform" value="Wheel0"/>
+			<property name="tireTransform" value="Wheel0"/>
+			<property name="tireSuspensionPercent" value="1"/>
+			<property name="torqueScale_motor_brake" value="1, .8"/>
+		</property>
+	
+		<property class="wheel1">
+			<property name="steerTransform" value="Wheel1"/>
+			<property name="tireTransform" value="Wheel1"/>
+			<property name="tireSuspensionPercent" value="1"/>
+			<property name="torqueScale_motor_brake" value="1, .8"/>
+		</property>
+
+		<property class="wheel2">
+			<property name="tireTransform" value="Wheel2"/>
+			<property name="tireSuspensionPercent" value="1"/>
+			<property name="torqueScale_motor_brake" value="1, 1"/>
+		</property>
+
+		<property class="wheel3">
+			<property name="tireTransform" value="Wheel3"/>
+			<property name="tireSuspensionPercent" value="1"/>
+			<property name="torqueScale_motor_brake" value="1, 1"/>
+		</property>
+
+		<property class="headlight">
+			<property name="class" value="Headlight"/>
+			<property name="bright" value=".75"/>
+			<property name="transform" value="M/HeadLights/Lights"/>
+			<property name="matT" value="M/HeadLights"/>
+			<property name="matEmissive" value="808080"/>
+			<property name="mod" value="light"/>
+			<property name="modT" value="M/LightBar"/>
+			<property name="modOnT" value="M/LightBar/Lights"/>
+			<property name="modMatEmissive" value="909090"/>
+			<property name="tailEmissive" value="c0c0c0"/>
+		</property>
+
+		<property class="plow">
+			<property name="class" value="VehiclePart"/>
+			<property name="mod" value="plow"/>
+			<property name="modT" value="M/Plow"/>
+			<property name="modRBT" value="Plow"/>
+		</property>
+		
+		<property class="turret">
+            <property name="class" value="Turret, V3WarTuck"/>
+            <property name="mod" value="turret"/>
+            <property name="modT" value="M/Turret"/>
+            <property name="yawT" value="M/Turret/Yaw"/>
+            <property name="pitchT" value="M/Turret/Yaw/Pitch"/>
+            <property name="muzzleT" value="M/Turret/Yaw/Pitch/Muzzle"/>
+            <property name="range" value="25"/>
+            <property name="damage" value="15"/>
+            <property name="fireInterval" value="0.75"/>
+	        <property name="ammoItem" value="ammoJunkTurretRegular"/>
+	        <property name="fireSound" value="junkturret_fire"/>
+            <property name="toggleKey" value="G"/>
+	        <property name="debug" value="false"/>
+	        <property name="minPitch" value="-45"/>
+	        <property name="maxPitch" value="25"/>
+	        <property name="returnDelay" value="2"/>
+	        <property name="sightGrace" value="1"/>
+	        <property name="startOn" value="false"/>
+			<property name="offWhenEmpty" value="true"/>
+			<property name="damageScale" value="1"/>
+            <property name="useAmmoDamage" value="true"/>
+			<property name="losTolerance" value="1"/>
+			<property name="killXP" value="100"/>
+            <property name="laser" value="false"/>
+            <property name="laserOnlyWithTarget" value="true"/>
+            <property name="laserColor" value="FF0000"/>
+            <property name="laserWidth" value="0.02"/>
+        </property>
+		
+		<property class="workbench">
+            <property name="class" value="VehiclePart"/>
+            <property name="mod" value="workbench"/>
+            <property name="modT" value="M/Workbench"/>
+        </property>
+		
+		<property class="forge">
+            <property name="class" value="VehiclePart"/>
+            <property name="mod" value="forge"/>
+            <property name="modT" value="M/Forge"/>
+        </property>
+		
+		<property class="chemistry">
+            <property name="class" value="VehiclePart"/>
+            <property name="mod" value="chemistryStation"/>
+            <property name="modT" value="M/ChemistryStation"/>
+        </property>
+		
+		<property class="campfire">
+            <property name="class" value="VehiclePart"/>
+            <property name="mod" value="campfire"/>
+            <property name="modT" value="M/Campfire"/>
+        </property>
+		
+		<property class="storage">
+			<property name="class" value="Storage"/>
+			<property name="mod" value="storage"/>
+			<property name="modT" value="M/Storage"/>
+		</property>
+	</vehicle>
+	
 <vehicle name="vehicleSteamVelocipede">
 		<property name="cameraDistance" value="3.5, 5"/>
 		<property name="cameraTurnRate" value=".2, .35"/>
@@ -841,7 +1068,7 @@
         <property name="tiltUpForce" value="1"/>
 		<property name="hopForce" value="6.0, .005"/>
         <property name="motorTorque_turbo" value="500, 180, 750, 180"/>
-        <property name="velocityMax_turbo" value="8, 6, 10, 6"/>
+        <property name="velocityMax_turbo" value="8, 6, 11, 7"/>
         <property name="brakeTorque" value="6000"/>
         <property name="unstickForce" value="1"/>
         <property name="waterDrag_y_velScale_velMaxScale" value="1.0, 0.5, .3"/>

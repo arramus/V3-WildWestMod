@@ -223,6 +223,37 @@
 			<passive_effect name="MagazineSize" operation="perc_add" value="1"/>
 		</effect_group>
 	</item_modifier>
+	
+<!-- Steam Wagon Mods -->
+
+	<item_modifier name="modVehicleCampfire" installable_tags="vcampfire" modifier_tags="campfire" blocked_tags="noMods" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="CustomIcon" value="modVehicleCampfire"/>
+    </item_modifier>
+	
+	<item_modifier name="modVehicleForge" installable_tags="vforge" modifier_tags="forge" blocked_tags="noMods" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="UnlockedBy" value="craftingWorkstations"/>
+		<property name="CustomIcon" value="modVehicleForge"/>
+    </item_modifier>
+	
+	<item_modifier name="modVehicleWorkbench" installable_tags="vworkbench" modifier_tags="workbench" blocked_tags="noMods" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="UnlockedBy" value="craftingWorkstations"/>
+		<property name="CustomIcon" value="modVehicleWorkbench"/>
+    </item_modifier>
+	
+	<item_modifier name="modVehicleTurret" installable_tags="vturret" modifier_tags="turret" blocked_tags="noMods" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="UnlockedBy" value="craftingWorkstations"/>
+		<property name="CustomIcon" value="modVehicleTurret"/>
+	</item_modifier>
+	
+	<item_modifier name="modVehicleChemistryStation" installable_tags="vchemistry" modifier_tags="chemistryStation" blocked_tags="noMods" type="attachment">
+		<property name="Extends" value="modGeneralMaster"/>
+		<property name="UnlockedBy" value="craftingWorkstations"/>
+		<property name="CustomIcon" value="modVehicleChemistryStation"/>
+    </item_modifier>
 
 <!-- arramus - Color additions -->
 

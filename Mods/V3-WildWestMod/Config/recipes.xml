@@ -5956,7 +5956,17 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="resourceGunPowder" count="20"/>
 	</recipe>
 	
-<!-- Steam Horse -->	
+<!-- Steam Wagon -->
+
+	<recipe name="vehicleSteamWagonPlaceable" count="1" craft_time="300" craft_area="workbench" tags="workbenchCrafting,packMuleCrafting">
+		<ingredient name="resourceForgedIron" count="100"/>
+		<ingredient name="vehicleWheels" count="4"/>		
+		<ingredient name="resourceWood" count="500"/>
+		<ingredient name="drinkJarBoiledWater" count="50"/>		
+		<ingredient name="resourceScrapPolymers" count="30"/>
+	</recipe>
+	
+<!-- Steam Velocipede -->
 
 	<recipe name="vehicleSteamVelocipedePlaceable" count="1" craft_time="300" craft_area="workbench" tags="perkGreaseMonkey,learnable,workbenchCrafting">
 		<ingredient name="resourceForgedIron" count="100"/>
@@ -6592,7 +6602,45 @@ either via a direct cvar change or via RecipeTagUnlock passive effect. cvar is n
 		<ingredient name="plantedMushroom1" count="1"/>
 		<ingredient name="OakravenHydroponicFeed" count="1"/>
 	</recipe>
-
+	
+	<!-- Steam Wagon Mods -->
+	
+	<recipe name="modVehicleCampfire" count="1" craft_area="workbench" tags="workbenchCrafting">
+		<ingredient name="resourceScrapIron" count="50"/>
+	</recipe>
+	
+	<recipe name="modVehicleForge" count="1" craft_area="workbench" tags="learnable,workbenchCrafting">
+		<ingredient name="resourceCobblestones" count="50"/>
+		<ingredient name="woodLogPillar100" count="1"/>
+		<ingredient name="resourceLeather" count="10"/>
+		<ingredient name="resourceDuctTape" count="3"/>
+		<ingredient name="resourceMetalPipe" count="3"/>
+	</recipe>
+	
+	<recipe name="modVehicleWorkbench" count="1" craft_area="workbench" tags="learnable,workbenchCrafting,isworkbench">
+		<ingredient name="resourceForgedIron" count="25"/>
+		<ingredient name="resourceMechanicalParts" count="20"/>
+		<ingredient name="resourceDuctTape" count="5"/>
+		<ingredient name="resourceNail" count="100"/>
+		<ingredient name="resourceWood" count="100"/>
+	</recipe>
+	
+	<recipe name="modVehicleTurret" count="1" craft_area="workbench" tags="learnable,perkTurrets,workbenchCrafting">
+		<ingredient name="resourceForgedIron" count="10"/>
+		<ingredient name="resourceMetalPipe" count="10"/>
+		<ingredient name="resourceDuctTape" count="10"/>
+		<ingredient name="resourceSpring" count="10"/>
+		<ingredient name="resourceMechanicalParts" count="10"/>
+	</recipe>	
+	
+	<recipe name="modVehicleChemistryStation" count="1" craft_area="workbench" tags="learnable,workbenchCrafting">
+		<ingredient name="toolBeaker" count="1"/>
+		<ingredient name="resourceForgedIron" count="100"/>
+		<ingredient name="toolCookingPot" count="3"/>
+		<ingredient name="resourceMetalPipe" count="30"/>
+		<ingredient name="resourceAcid" count="5"/>
+	</recipe>
+	
 	<conditional>
 		<if cond="mod_loaded('0-SCore_sphereii')">	
 	<!-- 0-Score Drop Box -->	

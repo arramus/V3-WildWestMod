@@ -10166,6 +10166,10 @@
 <lootcontainer name="vehicleMinibike" count="0" size="10,3" sound_open="UseActions/open_shopping_basket" open_time="0" sound_close="UseActions/close_shopping_basket" loot_quality_template="qualBaseTemplate">
 </lootcontainer>
 
+<!-- vehicleSteamWagon storage -->
+<lootcontainer name="vehicleSteamWagon" count="0" size="10,18" sound_open="UseActions/open_shopping_basket" open_time="0" sound_close="UseActions/close_shopping_basket" loot_quality_template="qualBaseTemplate">
+</lootcontainer>
+
 <!-- vehicleT3Horse storage -->
 <lootcontainer name="vehicleT3Horse" count="0" size="10,9" sound_open="UseActions/open_shopping_basket" open_time="0" sound_close="UseActions/close_shopping_basket" loot_quality_template="qualBaseTemplate">
 </lootcontainer>

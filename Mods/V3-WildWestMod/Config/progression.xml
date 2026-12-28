@@ -844,10 +844,10 @@
 	<crafting_skill name="craftingWorkstations" max_level="60" parent="attCrafting" name_key="craftingWorkstationsName" desc_key="craftingWorkstationsDesc" long_desc_key="craftingWorkstationsLongDesc" icon="ui_game_symbol_workbench">
 
 		<display_entry icon="forge,toolBellows,workbench,resourceLockPick" name_key="workstationsT1-1,workstationsT1-3,workstationsT1-4,workstationsT1-5" has_quality="false" unlock_level="4,8,10,12">
-			<unlock_entry item="forge" unlock_tier="1"/>
+			<unlock_entry item="forge,modVehicleForge" unlock_tier="1"/>
 			<!-- <unlock_entry item="cntChickenCoop" unlock_tier="2"/> --><!-- Planning for level 6 and workstationsT1-2 -->
 			<unlock_entry item="toolBellows" unlock_tier="2"/>
-			<unlock_entry item="workbench" unlock_tier="3"/>
+			<unlock_entry item="workbench,modVehicleWorkbench,modVehicleTurret" unlock_tier="3"/>
 			<unlock_entry item="resourceLockPick" unlock_tier="4"/>
 			<!-- <unlock_entry item="toolHeatLamp" unlock_tier="6"/> --><!-- Planning for level 14 and workstationsT1-6 -->
 		</display_entry>
@@ -874,7 +874,7 @@
 			<!--unlock_entry item="toolApiaryBroodBox" unlock_tier="2"/-->
 			<!-- <unlock_entry item="toolMixerBlade" unlock_tier="4"/> --><!-- Planning for level 46 and workstationsT4-4 -->
 			<unlock_entry item="toolDewFilter" unlock_tier="1"/>
-			<unlock_entry item="chemistryStation" unlock_tier="2"/>
+			<unlock_entry item="chemistryStation,modVehicleChemistryStation" unlock_tier="2"/>
 		</display_entry>
 		<display_entry icon="toolForgeCrucible" name_key="workstationsT5-5" has_quality="false" unlock_level="60">
 			<!-- <unlock_entry item="toolGlassware" unlock_tier="1"/> --><!-- Planning for level 54 and workstationsT5-1 -->
@@ -885,9 +885,9 @@
 		</display_entry>
 
 		<effect_group>
-			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="4,100" value="1" tags="forge"/>
+			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="4,100" value="1" tags="forge,modVehicleForge"/>
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="8,100" value="1" tags="toolBellows"/>
-			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="10,100" value="1" tags="workbench"/>
+			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="10,100" value="1" tags="workbench,modVehicleWorkbench,modVehicleTurret"/>
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="12,100" value="1" tags="resourceLockPick"/>
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="16,100" value="1" tags="cntDewCollectorVariantHelper"/>
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="20,100" value="1" tags="toolAnvil"/>
@@ -899,7 +899,7 @@
 			<!--passive_effect name="RecipeTagUnlocked" operation="base_set" level="40,100" value="1" tags="toolApiaryExtractor"/-->
 			<!--passive_effect name="RecipeTagUnlocked" operation="base_set" level="44,100" value="1" tags="toolApiaryBroodBox"/-->
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="40,100" value="1" tags="toolDewFilter"/>
-			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="44,100" value="1" tags="chemistryStation"/>
+			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="44,100" value="1" tags="chemistryStation,modVehicleChemistryStation"/>
 			<!--passive_effect name="RecipeTagUnlocked" operation="base_set" level="56,100" value="1" tags="toolApiarySmoker"/-->
 			<passive_effect name="RecipeTagUnlocked" operation="base_set" level="60,100" value="1" tags="toolForgeCrucible"/>
 		</effect_group>

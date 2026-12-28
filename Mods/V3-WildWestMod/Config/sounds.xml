@@ -79,6 +79,28 @@
    <MaxRepeatRate name="1.111" />
   </SoundDataNode>
   
+<!-- Steam Wagon -->
+  
+ <SoundDataNode name="Train_horn1"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+	<Noise ID="4" noise="60" time="3" heat_map_strength="0.2" heat_map_time="90"/>
+	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?TrainSteamWhistle1"/>
+	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?TrainSteamWhistle1"/>
+	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?TrainSteamWhistle1"/>
+	<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="1"/> <NoiseScale value="1"/> <MaxVoices value="3"/> <MaxEntities name="6"/> <MaxRepeatRate value="0.01"/> </SoundDataNode>
+	
+<SoundDataNode name="Train_idle_lp1"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?TrainWaiting1" Loop="true"/>
+	<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/> </SoundDataNode>
+
+<SoundDataNode name="Train_max_speed_lp1"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?SteamTrainChug Away1" Loop="true"/>
+	<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="10"/> <MaxRepeatRate value="0.01"/> </SoundDataNode>	
+		
+<SoundDataNode name="Train_accel11"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>
+	<Noise ID="3" noise="30" time="3" muffled_when_crouched="0.65" heat_map_strength="0.05" heat_map_time="60"/>
+	<AudioClip ClipName="#@modfolder:Resources/SteamWarOak.unity3d?SteamTrainChug Away1"/>
+	<LocalCrouchVolumeScale value="1.0"/> <CrouchNoiseScale value="0.5"/> <NoiseScale value="1"/> <MaxVoices value="2"/> <MaxRepeatRate value="0.01"/> </SoundDataNode>
+  
 <!-- Steam Horse -->
 
 <SoundDataNode name="Train_horn"> <AudioSource name="@:Sounds/Prefabs/AudioSource_Vehicle.prefab"/>

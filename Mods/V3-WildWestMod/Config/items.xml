@@ -7175,6 +7175,23 @@
 
 <!-- VEHICLES -->
 
+<item name="vehicleSteamWagonPlaceable">
+	<property name="Extends" value="vehicleMinibikePlaceable"/>
+	<property name="Tags" value="T3,vehicle,vengine,vfuel,vlight,vplow,vseat,vstorage,vturret,vworkbench,vforge,vchemistry,vcampfire,canHaveCosmetic"/>
+	<property name="Meshfile" value="#@modfolder:Resources/SteamWarOak.unity3d?SteamWarOak"/>
+	<property name="EconomicValue" value="30000"/>
+	<!--property name="TraderStageTemplate" value="vehicleTier4"/--><!-- vehicleTruck4x4Placeable -->
+	<property class="Action1">
+		<property name="Vehicle" value="vehicleSteamWagon"/>
+		<property name="VehicleSize" value="3.5, 2.1, 5"/>
+	</property>
+	<effect_group name="main" tiered="false">
+		<passive_effect name="ModSlots" operation="base_set" value="8"/>
+		<passive_effect name="ModPowerBonus" operation="base_add" value="300" tags="EconomicValue"/>
+		<passive_effect name="DegradationMax" operation="base_set" value="8000"/>
+	</effect_group>
+</item>
+
 <item name="vehicleSteamVelocipedePlaceable">
 	<property name="Extends" value="vehicleMinibikePlaceable"/>
 	<property name="Tags" value="vehicle,vengine,vfuel,vlight,vseat,vstorage,canHaveCosmetic"/>
@@ -7722,8 +7739,8 @@
 				<property name="Delay" value="0"/>
 				<property name="Use_time" value="0"/>
 				<property name="Sound_start" value="open_supply_crate"/>
-				<property name="Create_item" value="meleeWpnBladeT1HuntingKnife,meleeToolSalvageT1Wrench,armorRangerHelmet,foodWildWestPineConeJam,foodTallmanBradJerky,foodBlueberryPemmican,medicalFirstAidBandage,drinkJarBoiledWater,qc_eliminateanimals,qc_eliminatecrispyfamily,qc_eliminatezombies,qc_chuckwagondinnerbell01,vehicleWWMDinkyDonkeyPlaceable,qc_eliminateferalgunslingerwight,qc_eliminateradiatedgunslingerwight,qc_eliminatechargedgunslingerwight,qc_eliminateinfernalgunslingerwight,modArmorHelmetLight,backpackMedium,modArmorTripleStoragePocket"/>
-				<property name="Create_item_count" value="2-3,1-2,1-2,2,2,2,2,3,1,1,1,1,1,1,1,1,1,1,1,1"/>
+				<property name="Create_item" value="meleeWpnBladeT1HuntingKnife,meleeToolSalvageT1Wrench,armorRangerHelmet,foodWildWestPineConeJam,foodTallmanBradJerky,foodBlueberryPemmican,medicalFirstAidBandage,drinkJarBoiledWater,qc_eliminateanimals,qc_eliminatecrispyfamily,qc_eliminatezombies,qc_chuckwagondinnerbell01,vehicleWWMDinkyDonkeyPlaceable,qc_eliminateferalgunslingerwight,qc_eliminateradiatedgunslingerwight,qc_eliminatechargedgunslingerwight,qc_eliminateinfernalgunslingerwight,modArmorHelmetLight,backpackMedium,modArmorTripleStoragePocket,modVehicleCampfire"/>
+				<property name="Create_item_count" value="2-3,1-2,1-2,2,2,2,2,3,1,1,1,1,1,1,1,1,1,1,1,1,1"/>
 			</property>
 		</item>
 		

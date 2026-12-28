@@ -4173,7 +4173,29 @@
 			
 <!-- VEHICLES -->
 
-	<entity_class name="vehicleSteamVelocipede">
+<entity_class name="vehicleSteamWagon">
+	<property name="Class" value="EntityVJeep"/>
+	<property name="Tags" value="vehicle,usesGas"/>
+	<property name="Prefab" value="#@modfolder:Resources/SteamWarOak.unity3d?SteamWarOak"/>
+	<property name="ModelType" value="Standard"/>
+	<property name="SurfaceCategory" value="metal"/>
+	<property name="IgnoreTrigger" value="true"/>
+	<property name="LootList" value="vehicleSteamWagon"/>
+	<property name="IsEnemyEntity" value="false"/>
+	<property class="Explosion">
+		<property name="ParticleIndex" value="29"/>
+		<property name="RadiusBlocks" value="5"/>
+		<property name="RadiusEntities" value="5"/>
+		<property name="BlockDamage" value="100"/>
+		<property name="EntityDamage" value="100"/>
+	</property>
+	<property name="RotateToGround" value="true"/>
+	<property name="Faction" value="none"/>
+	<property name="MapIcon" value="ui_game_symbol_steamwagon"/>
+	<property name="NavObject" value="SteamWagon"/>
+</entity_class>
+
+<entity_class name="vehicleSteamVelocipede">
 	<property name="Class" value="EntityMotorcycle"/>
 	<property name="Tags" value="vehicle,usesGas,bikerSetBonus"/>
 	<property name="Prefab" value="#@modfolder:Resources/SteamMotorcycle.unity3d?SteamMotorcycle"/>
