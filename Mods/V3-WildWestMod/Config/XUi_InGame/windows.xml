@@ -9,6 +9,8 @@
 		</window>
 	</append>
 	
+    <!-- Increase Radial Dial count from 13 to 14 to allow for additional icons -->
+	<set xpath="/windows/window[@name='windowRadial']/rect/@repeat_count">14</set>	
     <!-- Increase width to accomodate reversed rows and cols values -->
     <set xpath="/windows/window[@name='windowBackpack']/@width">895</set>
     <!-- Moving dukes further right for increased width -->
